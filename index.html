@@ -546,7 +546,7 @@ function renderInfo(){
   const doc=D.infodocs.find(r=>r.id===ym)||{id:ym,month:ym};
   if(builtFor!=="info/"+ym){
     builtFor="info/"+ym;
-    page.innerHTML=`<p class="lead">არჩილი ამ გვერდზე ავსებს ინფორმაციას 1–3 რიცხვში და საჭიროებისამებრ მთელი თვის განმავლობაში. სხვაგან გაგზავნა საჭირო არ არის. ცარიელი განყოფილება უბრალოდ გამოტოვეთ.</p>
+    page.innerHTML=`<p class="lead">ამ გვერდზე ინფორმაცია უნდა შეივსოს ყოველი თვის 1–3 რიცხვში და საჭიროებისამებრ დაემატოს მთელი თვის განმავლობაში. ამის შემდეგ უნდა გადმოიგზავნოს გადასახედად მწვანე ღილაკით.</p>
      <section class="panel"><h2>სტატუსი</h2><div id="infoStatus"></div></section>
      <section class="card"><div class="grid2">${INFO.filter(f=>f.k!=="amq").map(f=>fieldHTML(f,dis)).join("")}
        <div class="f wide"><label>5. პროდუქტები მომდევნო თვის ვიდეოებისთვის</label><div id="prodList"></div><span class="hint" id="prodEmpty"></span><div><button type="button" class="addsm" id="prodAdd" ${dis}>+ პროდუქტის დამატება</button></div></div>
