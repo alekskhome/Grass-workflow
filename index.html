@@ -300,7 +300,9 @@ const sel={videos:null};
 const filt={videos:null};
 const names={};
 const now=new Date();
-let ym=now.getFullYear()+"-"+String(now.getMonth()+1).padStart(2,"0");
+const _nx=new Date(now.getFullYear(),now.getMonth()+1,1);
+const workYM=_nx.getFullYear()+"-"+String(_nx.getMonth()+1).padStart(2,"0");
+let ym=workYM;
 let tab="overview",mounted=null,builtFor=null,saving=0;
 const saveState={};
 try{const h=location.hash.slice(1);if(TABS.some(t=>t[0]===h))tab=h}catch(e){}
@@ -403,7 +405,7 @@ function renderOverview(){
   const page=$("page");if(!page)return;
   const focusKey=document.activeElement&&document.activeElement.dataset&&document.activeElement.dataset.task;
   const vids=monthList("items"),idoc=D.infodocs.find(r=>r.id===ym)||{};
-  const cur=ym===(now.getFullYear()+"-"+String(now.getMonth()+1).padStart(2,"0"));
+  const cur=ym===workYM;
   const day=now.getDate();
   const isDone=k=>{const c=D.checks.find(x=>x.id===ym+"_"+k);return !!(c&&c.done)};
   const total=PHASES.reduce((n,p)=>n+p.tasks.length,0);
