@@ -13,21 +13,21 @@
 :root{
   --bg:#f2f5f3; --surface:#ffffff; --ink:#17231c; --muted:#5d6d63; --line:#d9e1dc;
   --accent:#1f5c3a; --accent-ink:#ffffff; --accent-soft:#e3efe8;
-  --s-draft:#8a948e; --s-review:#b7791f; --s-fix:#c2413a; --s-ok:#2f855a;
+  --s-draft:#8a948e; --s-ready:#2b6cb0; --s-review:#b7791f; --s-fix:#c2413a; --s-ok:#2f855a;
   --font:'Noto Sans Georgian',system-ui,-apple-system,'Segoe UI',sans-serif;
 }
 @media (prefers-color-scheme:dark){
   :root:not([data-theme="light"]){
     --bg:#101612; --surface:#18211b; --ink:#e6eee9; --muted:#9baba1; --line:#2b372f;
     --accent:#5fb985; --accent-ink:#0d1a12; --accent-soft:#1f3328;
-    --s-draft:#9aa59e; --s-review:#e0a53b; --s-fix:#ee7b72; --s-ok:#5fc38c;
+    --s-draft:#9aa59e; --s-ready:#63a4e8; --s-review:#e0a53b; --s-fix:#ee7b72; --s-ok:#5fc38c;
     color-scheme:dark;
   }
 }
 :root[data-theme="dark"]{
   --bg:#101612; --surface:#18211b; --ink:#e6eee9; --muted:#9baba1; --line:#2b372f;
   --accent:#5fb985; --accent-ink:#0d1a12; --accent-soft:#1f3328;
-  --s-draft:#9aa59e; --s-review:#e0a53b; --s-fix:#ee7b72; --s-ok:#5fc38c;
+  --s-draft:#9aa59e; --s-ready:#63a4e8; --s-review:#e0a53b; --s-fix:#ee7b72; --s-ok:#5fc38c;
   color-scheme:dark;
 }
 *{box-sizing:border-box}
@@ -232,7 +232,7 @@ td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
 const TYPES=["სწავლება","ვიზუალური დამტკიცება (Before/After)","მითების გაქარწყლება","ბათუმის კლიმატი","უსაფრთხოება","B2B","სანდოობა","სეგმენტის შიშზე პასუხი"];
 const AUD=["B2B","B2C","B2B + B2C"];
 const FEARS=["ავტომობილის დაზიანების შიში","ზარალი უხარისხო ან არასერტიფიცირებული პროდუქციისგან","ეჭვი ეფექტურობაში","გაზავების სირთულე და აღჭურვილობის არქონა","ჯანმრთელობა და სუნი","ყალბი, გაზავებული ან ვადაგასული პროდუქციის შიში ონლაინ ყიდვისას","B2B: მაღალი ხარჯი ერთ რეცხვაზე","B2B: არასტაბილური შედეგი და ცვალებადი კადრები","B2B: მიწოდების მოუწესრიგებლობა","ჩვევის ინერცია","აღქმითი გაერთიანება","შედეგის ხანმოკლეობის განცდა","არჩევანის სირთულე","უცნობი ბრენდი","B2B: გადასვლის რისკი"];
-const ST_VIDEO=[{k:"draft",t:"მზადდება",c:"var(--s-draft)"},{k:"review",t:"არჩილის განხილვაში",c:"var(--s-review)"},{k:"fix",t:"საჭიროებს შესწორებას",c:"var(--s-fix)"},{k:"ok",t:"დამტკიცებულია",c:"var(--s-ok)"}];
+const ST_VIDEO=[{k:"draft",t:"მზადდება",c:"var(--s-draft)"},{k:"ready",t:"მზადაა",c:"var(--s-ready)"},{k:"review",t:"არჩილის განხილვაში",c:"var(--s-review)"},{k:"fix",t:"საჭიროებს შესწორებას",c:"var(--s-fix)"},{k:"ok",t:"დამტკიცებულია",c:"var(--s-ok)"}];
 const MONTHS=["იანვარი","თებერვალი","მარტი","აპრილი","მაისი","ივნისი","ივლისი","აგვისტო","სექტემბერი","ოქტომბერი","ნოემბერი","დეკემბერი"];
 const A="არჩილი",AM="Alter Media",GA="GRASS + Alter Media";
 
